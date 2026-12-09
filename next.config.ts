@@ -14,7 +14,7 @@ if (process.env.NEXT_PUBLIC_GA4_ID) {
   connectHosts.push('https://*.google-analytics.com', 'https://*.analytics.google.com', 'https://www.googletagmanager.com');
 }
 if (process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY) { scriptHosts.push('https://challenges.cloudflare.com'); frameHosts.push('https://challenges.cloudflare.com'); }
-if (process.env.NEXT_PUBLIC_CALENDLY_URL) { frameHosts.push('https://calendly.com'); }
+{ frameHosts.push('https://calendly.com'); }
 
 // NOTE: Next.js injects small inline bootstrap scripts, so 'unsafe-inline' is kept for script-src.
 // A nonce-based strict CSP requires dynamic rendering (see README → Security hardening).

@@ -18,7 +18,7 @@ export default async function Contact({ params }: { params: Promise<{ locale: st
           <p className="mb-6 text-sm text-ink-muted">
             WhatsApp: <a className="font-semibold underline underline-offset-2 hover:text-ink" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">{WHATSAPP_DISPLAY}</a>
           </p>
-          <CalendlyEmbed url={process.env.NEXT_PUBLIC_CALENDLY_URL || ''} email={entities.global.generalEmail} whatsapp={whatsappUrl()} whatsappDisplay={WHATSAPP_DISPLAY} />
+          <CalendlyEmbed url={process.env.NEXT_PUBLIC_CALENDLY_URL || 'https://calendly.com/budify-info/budify-demo'} email={entities.global.generalEmail} whatsapp={whatsappUrl()} whatsappDisplay={WHATSAPP_DISPLAY} />
         </div>
       </Section>
     </>
