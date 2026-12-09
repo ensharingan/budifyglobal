@@ -44,7 +44,7 @@ async function emailLead(p: Record<string, unknown>): Promise<boolean> {
       headers: { authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'content-type': 'application/json' },
       body: JSON.stringify({
         from: process.env.LEAD_EMAIL_FROM || 'Budify Leads <signups@budify.co.za>',
-        to: [process.env.LEAD_NOTIFY_EMAIL || 'sales@budify.co.za'],
+        to: [process.env.LEAD_NOTIFY_EMAIL || 'info@budify.co.za'],
         reply_to: typeof p.email === 'string' ? p.email : undefined,
         subject: `New demo request: ${String(p.company || p.name || 'Unknown').slice(0, 80)}`,
         html: `<table cellpadding="6">${rows}</table>`
