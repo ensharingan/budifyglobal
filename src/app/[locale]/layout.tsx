@@ -15,6 +15,7 @@ import ConsentManager from '@/components/compliance/ConsentManager';
 import AgeGate from '@/components/compliance/AgeGate';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import WhatsAppButton from '@/components/WhatsAppButton';
 import JsonLd from '@/components/JsonLd';
 import { SITE_URL } from '@/lib/site';
 import { pickMessages } from '@/lib/pick';
@@ -80,6 +81,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
                 <Header />
                 <main id="main" tabIndex={-1}>{children}</main>
                 <Footer />
+                <WhatsAppButton />
               </div>
               <AgeGate />
             </ConsentManager>
