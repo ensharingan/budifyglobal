@@ -4,6 +4,7 @@ import BrandMark from './BrandMark';
 import CookieSettingsButton from './compliance/CookieSettingsButton';
 import { FOOTER_LINKS, MAIN_NAV } from '@/lib/nav';
 import { marketOf } from '@/i18n/locales';
+import { WHATSAPP_DISPLAY, whatsappUrl } from '@/lib/contact';
 
 export default async function Footer() {
   const locale = await getLocale();
@@ -31,6 +32,7 @@ export default async function Footer() {
           <h2 className="text-sm font-semibold">{t('footer.company')}</h2>
           <ul className="mt-3 space-y-1">
             <li><LocaleLink className={linkCls} href="/contact">{t('nav.bookDemo')}</LocaleLink></li>
+            <li><a className={linkCls} href={whatsappUrl()} target="_blank" rel="noopener noreferrer">WhatsApp {WHATSAPP_DISPLAY}</a></li>
             <li><LocaleLink className={linkCls} href="/security">{t('footer.links.security')}</LocaleLink></li>
             <li><LocaleLink className={linkCls} href="/status">{t('footer.links.status')}</LocaleLink></li>
             <li><LocaleLink className={linkCls} href="/sub-processors">{t('footer.links.subProcessors')}</LocaleLink></li>
