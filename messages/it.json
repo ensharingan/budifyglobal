@@ -1,5 +1,8 @@
 {
-  "_meta": {"language":"it","status":"core-only machine-draft – remaining keys fall back to English; requires professional review"},
+  "_meta": {
+    "language": "it",
+    "status": "core-only machine-draft – remaining keys fall back to English; requires professional review"
+  },
   "nav": {
     "primary": "Navigazione principale",
     "features": "Funzionalità",
@@ -126,6 +129,13 @@
       "label": "Acconsento a che Budify tratti i dati personali da me inseriti per rispondere alla mia richiesta, come descritto nell’{privacy}.",
       "privacyLink": "Informativa sulla privacy",
       "purpose": "Finalità: utilizziamo i Suoi dati esclusivamente per rispondere alla Sua richiesta e organizzare una demo. Base giuridica: il Suo consenso. Può revocare il consenso in qualsiasi momento scrivendo a {email}."
+    },
+    "book": {
+      "open": "Open the booking page in a new tab",
+      "noscript": "Please enable JavaScript or use the link below to book.",
+      "fallback": "Online booking is being set up. Please WhatsApp or email us and we will arrange a time.",
+      "emailLabel": "Email",
+      "iframeTitle": "Book a Budify demo"
     }
   }
 }

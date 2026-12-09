@@ -550,6 +550,13 @@
       "subject": "Veuillez confirmer votre abonnement aux actualités de Budify",
       "body": "Veuillez confirmer votre abonnement en ouvrant ce lien : {link}",
       "ignore": "Si vous n’êtes pas à l’origine de cette demande, ignorez ce courriel : vous ne serez pas abonné(e)."
+    },
+    "book": {
+      "open": "Ouvrir la page de réservation dans un nouvel onglet",
+      "noscript": "Activez JavaScript ou utilisez le lien ci-dessous pour réserver.",
+      "fallback": "La réservation en ligne est en cours de configuration. Écrivez-nous sur WhatsApp ou par e-mail et nous fixerons un créneau.",
+      "emailLabel": "E-mail",
+      "iframeTitle": "Réserver une démo Budify"
     }
   },
   "legal": {

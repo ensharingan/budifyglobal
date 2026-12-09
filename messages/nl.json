@@ -1,5 +1,8 @@
 {
-  "_meta": {"language":"nl","status":"core-only machine-draft – remaining keys fall back to English; requires professional review"},
+  "_meta": {
+    "language": "nl",
+    "status": "core-only machine-draft – remaining keys fall back to English; requires professional review"
+  },
   "nav": {
     "primary": "Hoofdnavigatie",
     "features": "Functies",
@@ -126,6 +129,13 @@
       "label": "Ik geef toestemming aan Budify om de door mij ingevoerde persoonsgegevens te verwerken om mijn aanvraag te beantwoorden, zoals beschreven in het {privacy}.",
       "privacyLink": "Privacybeleid",
       "purpose": "Doel: wij gebruiken uw gegevens uitsluitend om uw aanvraag te beantwoorden en een demo te plannen. Rechtsgrond: uw toestemming. U kunt uw toestemming op elk moment intrekken via een e-mail aan {email}."
+    },
+    "book": {
+      "open": "Open the booking page in a new tab",
+      "noscript": "Please enable JavaScript or use the link below to book.",
+      "fallback": "Online booking is being set up. Please WhatsApp or email us and we will arrange a time.",
+      "emailLabel": "Email",
+      "iframeTitle": "Book a Budify demo"
     }
   }
 }

@@ -1,5 +1,8 @@
 {
-  "_meta": {"language":"ca","status":"core-only machine-draft – remaining keys fall back to English; requires professional review"},
+  "_meta": {
+    "language": "ca",
+    "status": "core-only machine-draft – remaining keys fall back to English; requires professional review"
+  },
   "nav": {
     "primary": "Navegació principal",
     "features": "Funcionalitats",
@@ -126,6 +129,13 @@
       "label": "Accepto que Budify tracti les dades personals que he introduït per respondre a la meva consulta, tal com es descriu a la {privacy}.",
       "privacyLink": "Política de privacitat",
       "purpose": "Finalitat: utilitzem les seves dades únicament per respondre a la seva consulta i organitzar una demostració. Base jurídica: el seu consentiment. Pot retirar el consentiment en qualsevol moment enviant un correu electrònic a {email}."
+    },
+    "book": {
+      "open": "Open the booking page in a new tab",
+      "noscript": "Please enable JavaScript or use the link below to book.",
+      "fallback": "Online booking is being set up. Please WhatsApp or email us and we will arrange a time.",
+      "emailLabel": "Email",
+      "iframeTitle": "Book a Budify demo"
     }
   }
 }

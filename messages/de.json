@@ -550,6 +550,13 @@
       "subject": "Bitte bestätigen Sie Ihr Abonnement der Budify-Neuigkeiten",
       "body": "Bitte bestätigen Sie Ihr Abonnement, indem Sie diesen Link öffnen: {link}",
       "ignore": "Wenn Sie dies nicht angefordert haben, ignorieren Sie diese E-Mail – Sie werden nicht angemeldet."
+    },
+    "book": {
+      "open": "Buchungsseite in neuem Tab öffnen",
+      "noscript": "Bitte aktivieren Sie JavaScript oder nutzen Sie den Link unten zur Buchung.",
+      "fallback": "Die Online-Buchung wird eingerichtet. Schreiben Sie uns per WhatsApp oder E-Mail, dann vereinbaren wir einen Termin.",
+      "emailLabel": "E-Mail",
+      "iframeTitle": "Budify-Demo buchen"
     }
   },
   "legal": {

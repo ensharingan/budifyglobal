@@ -550,6 +550,13 @@
       "subject": "Sicela uqinisekise ukubhalisela kwakho izibuyekezo ze-Budify",
       "body": "Sicela uqinisekise ukubhalisela kwakho ngokuvula lesi sixhumanisi: {link}",
       "ignore": "Uma ungazicelanga lokhu, ungayinaki le imeyili – ngeke ubhaliswe."
+    },
+    "book": {
+      "open": "Open the booking page in a new tab",
+      "noscript": "Please enable JavaScript or use the link below to book.",
+      "fallback": "Online booking is being set up. Please WhatsApp or email us and we will arrange a time.",
+      "emailLabel": "Email",
+      "iframeTitle": "Book a Budify demo"
     }
   },
   "legal": {

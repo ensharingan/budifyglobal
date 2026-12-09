@@ -550,6 +550,13 @@
       "subject": "โปรดยืนยันการสมัครรับข่าวสารจาก Budify",
       "body": "โปรดยืนยันการสมัครรับข่าวสารโดยเปิดลิงก์นี้: {link}",
       "ignore": "หากคุณไม่ได้เป็นผู้ร้องขอ โปรดเพิกเฉยต่ออีเมลนี้ คุณจะไม่ถูกสมัครรับข่าวสาร"
+    },
+    "book": {
+      "open": "Open the booking page in a new tab",
+      "noscript": "Please enable JavaScript or use the link below to book.",
+      "fallback": "Online booking is being set up. Please WhatsApp or email us and we will arrange a time.",
+      "emailLabel": "Email",
+      "iframeTitle": "Book a Budify demo"
     }
   },
   "legal": {
